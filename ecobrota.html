@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>EcoBrota - Donde los residuos florecen</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --verde-oscuro: #245b2a;
+      --verde-claro: #6fcf6b;
+      --amarillo: #ffd54f;
+      --gris-fondo: #f5f5f5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: var(--gris-fondo);
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background-color: var(--verde-oscuro);
+      color: white;
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      letter-spacing: 1px;
+    }
+    header span {
+      font-size: 0.8rem;
+      opacity: 0.8;
+    }
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      padding: 70px 40px 60px;
+      background: linear-gradient(120deg, var(--verde-oscuro), var(--verde-claro));
+      color: white;
+      text-align: left;
+    }
+    .hero h2 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.05rem;
+      max-width: 650px;
+    }
+    .hero-lema {
+      font-style: italic;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background-color: var(--amarillo);
+      color: #222;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+      font-size: 0.95rem;
+    }
+    .btn:hover {
+      filter: brightness(0.95);
+    }
+    .container {
+      padding: 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+      background-color: white;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    .section-title {
+      margin-top: 0;
+      margin-bottom: 16px;
+      font-size: 1.8rem;
+      color: var(--verde-oscuro);
+    }
+    .subtitulo {
+      font-weight: bold;
+      margin-top: 18px;
+      color: #333;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 10px;
+    }
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 18px;
+      background-color: #fafafa;
+    }
+    .card h3 {
+      margin-top: 0;
+      color: var(--verde-oscuro);
+    }
+    .tag {
+      display: inline-block;
+      background-color: #e0f2e9;
+      color: var(--verde-oscuro);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #222;
+      color: #eee;
+      font-size: 0.85rem;
+      margin-top: 40px;
+    }
+    @media (max-width: 600px) {
+      header, .hero, .container {
+        padding: 20px;
+      }
+      .hero h2 {
+        font-size: 2rem;
+      }
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <header>
+        <div style="display: flex; align-items: center;">
+          <div>
+            <h1>EcoBrota</h1>
+            <span>Donde los residuos florecen</span>
+          </div>
+          <img src="logo.png" alt="Logo EcoBrota" style="height: 150px; margin-left: 30px;">
+        </div>
+        <nav>
+          <a href="#empresa">Nuestra empresa</a>
+          <a href="#servicio">Qué hacemos</a>
+          <a href="#clientes">Clientes</a>
+          <a href="#modelo">Sostenibilidad</a>
+          <a href="#compra">Comprar</a>
+          <a href="#pedido">Pedido</a>
+          <a href="#equipo">Equipo</a>
+        </nav>
+      </header>
+      
+
+      <section class="hero">
+        <div class="hero-content" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;">
+          <div class="hero-text" style="flex: 1; min-width: 280px; max-width: 600px;">
+            <h2>Transformamos residuos en vida</h2>
+            <p>
+              En EcoBrota convertimos residuos orgánicos en compost de alta calidad.  
+              Damos una segunda vida a lo que otros descartan, creando un impacto positivo en el planeta.
+            </p>
+            <p class="hero-lema">«Donde los residuos florecen»</p>
+            <a href="#empresa" class="btn">Conócenos</a>
+          </div>
+          <div class="hero-logo" style="flex: 1; text-align: center; min-width: 280px;">
+            <img src="loga.png" alt="Logo EcoBrota" style="max-width: 400px; width: 100%; height: auto;">
+          </div>
+        </div>
+      </section>
+      
+
+  <main>
+
+    <!-- Empresa -->
+    <section id="empresa" class="container">
+      <h2 class="section-title">Nuestra empresa</h2>
+      <p>
+        EcoBrota es una empresa dedicada a la recolección y reutilización de residuos orgánicos. Transformamos estos residuos en compost de alta calidad que distribuimos a agricultores, municipios y personas con huertos urbanos. Nuestro objetivo es ofrecer una alternativa ecológica, eficiente y sostenible al tratamiento tradicional de residuos.Nacimos para dar respuesta a dos necesidades reales: la enorme cantidad de residuos orgánicos que se generan diariamente y la falta de acceso a abono ecológico y económico para pequeños agricultores y jardines. Hoy, EcoBrota es un puente entre quienes generan residuos y quienes necesitan un recurso natural para nutrir sus cultivos. 
+      </p>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicio" class="container">
+      <h2 class="section-title">Qué hacemos</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Recolección de residuos</h3>
+          <p>Colaboramos con negocios para recoger sus residuos orgánicos.</p>
+        </div>
+        <div class="card">
+          <h3>Transformación en compost</h3>
+          <p>Procesamos los residuos mediante compostaje controlado.</p>
+        </div>
+        <div class="card">
+          <h3>Distribución local</h3>
+          <p>Vendemos compost a agricultores, huertos urbanos y municipios.</p>
+        </div>
+        <div class="card">
+          <h3>Impacto ambiental</h3>
+          <p>Reducimos emisiones y mejoramos la salud del suelo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clientes -->
+    <section id="clientes" class="container">
+      <h2 class="section-title">A quién servimos</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Colaboradores</h3>
+          <ul>
+            <li>Restaurantes</li>
+            <li>Mercados</li>
+            <li>Hoteles</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Clientes</h3>
+          <ul>
+            <li>Agricultores</li>
+            <li>Huertos urbanos</li>
+            <li>Municipios</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sostenibilidad -->
+    <section id="modelo" class="container">
+      <h2 class="section-title">Compromiso con la sostenibilidad</h2>
+      <p>
+        En ECOBROTA impulsamos un modelo de producción responsable basado en los principios de la economía circular. Recuperamos residuos orgánicos, los transformamos mediante procesos eficientes y devolvemos su valor a la tierra en forma de recursos que regeneran el suelo. Nuestro trabajo busca demostrar que cada material puede tener una segunda vida y que la sostenibilidad se construye con acciones reales y constantes. Porque cuando cuidamos el ciclo natural, los residuos dejan de ser un problema y se convierten en una oportunidad para que todo vuelva a florecer.
+    <!-- COMPRA -->
+    <section id="compra" class="container">
+      <h2 class="section-title">Compra nuestro abono EcoBrota</h2>
+      <p>Disponible en varios formatos para todo tipo de cultivos.</p>
+
+      <div class="productos" style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+        margin-top: 30px;
+      ">
+
+        <article class="producto" style="border:1px solid #ddd; padding:20px; background:#fafafa;">
+          <h3>Saco 5 kg</h3>
+          <p>Para macetas y plantas pequeñas.</p>
+          <p class="precio" style="font-weight:bold; color:#245b2a;">4,90 €</p>
+          <a href="#pedido" class="btn">Añadir al pedido</a>
+        </article>
+
+        <article class="producto" style="border:1px solid #ddd; padding:20px; background:#fafafa;">
+          <h3>Saco 10 kg</h3>
+          <p>Perfecto para huertos urbanos.</p>
+          <p class="precio" style="font-weight:bold; color:#245b2a;">8,90 €</p>
+          <a href="#pedido" class="btn">Añadir al pedido</a>
+        </article>
+
+        <article class="producto" style="border:1px solid #ddd; padding:20px; background:#fafafa;">
+          <h3>Saco 20 kg</h3>
+          <p>Para jardines y uso frecuente.</p>
+          <p class="precio" style="font-weight:bold; color:#245b2a;">14,90 €</p>
+          <a href="#pedido" class="btn">Añadir al pedido</a>
+        </article>
+
+        <article class="producto" style="border:1px solid #ddd; padding:20px; background:#fafafa;">
+          <h3>Saco 40 kg</h3>
+          <p>Formato profesional.</p>
+          <p class="precio" style="font-weight:bold; color:#245b2a;">24,90 €</p>
+          <a href="#pedido" class="btn">Añadir al pedido</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PEDIDO -->
+    <section id="pedido" class="container">
+      <h2 class="section-title">Realiza tu pedido</h2>
+      <p>Selecciona cantidades y completa tus datos.</p>
+
+      <form id="form-pedido" style="margin-top: 30px;">
+
+        <h3 style="color:#245b2a;">Selecciona tus productos</h3>
+
+        <table style="width:100%; border-collapse: collapse; margin-top: 15px;">
+          <tr style="background:#e8f5e9;">
+            <th style="padding:10px; border:1px solid #ccc;">Producto</th>
+            <th style="padding:10px; border:1px solid #ccc;">Precio</th>
+            <th style="padding:10px; border:1px solid #ccc;">Cantidad</th>
+          </tr>
+
+          <tr>
+            <td style="padding:10px; border:1px solid #ccc;">Saco 5 kg</td>
+            <td style="padding:10px; border:1px solid #ccc;">4,90 €</td>
+            <td style="padding:10px; border:1px solid #ccc;">
+              <input type="number" name="saco5" min="0" value="0" style="width:60px;">
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:10px; border:1px solid #ccc;">Saco 10 kg</td>
+            <td style="padding:10px; border:1px solid #ccc;">8,90 €</td>
+            <td style="padding:10px; border:1px solid #ccc;">
+              <input type="number" name="saco10" min="0" value="0" style="width:60px;">
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:10px; border:1px solid #ccc;">Saco 20 kg</td>
+            <td style="padding:10px; border:1px solid #ccc;">14,90 €</td>
+            <td style="padding:10px; border:1px solid #ccc;">
+              <input type="number" name="saco20" min="0" value="0" style="width:60px;">
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:10px; border:1px solid #ccc;">Saco 40 kg</td>
+            <td style="padding:10px; border:1px solid #ccc;">24,90 €</td>
+            <td style="padding:10px; border:1px solid #ccc;">
+              <input type="number" name="saco40" min="0" value="0" style="width:60px;">
+            </td>
+          </tr>
+        </table>
+
+        <h3 style="margin-top:30px; color:#245b2a;">Datos del comprador</h3>
+
+        <label>Nombre completo</label><br>
+        <input type="text" name="nombre" required style="width:100%; padding:8px; margin:6px 0;"><br>
+
+        <label>Correo electrónico</label><br>
+        <input type="email" name="email" required style="width:100%; padding:8px; margin:6px 0;"><br>
+
+        <label>Dirección de entrega</label><br>
+        <input type="text" name="direccion" required style="width:100%; padding:8px; margin:6px 0;"><br>
+
+        <label>Mensaje adicional (opcional)</label><br>
+        <textarea name="mensaje" rows="4" style="width:100%; padding:8px; margin:6px 0;"></textarea><br>
+
+        <button type="submit" class="btn" style="margin-top:10px;">Enviar pedido</button>
+      </form>
+
+      <p style="margin-top:20px; font-size:0.9rem;">
+        *Nos pondremos en contacto contigo para confirmar el pedido y acordar la entrega.
+      </p>
+    </section>
+
+    <!-- Equipo -->
+    <section id="equipo" class="container">
+      <h2 class="section-title">Nuestro equipo</h2>
+      <p>EcoBrota está formado por un equipo comprometido con el medio ambiente.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Dirección general</h3>
+          <ul>
+            <li>Coordinación global</li>
+            <li>Relación con instituciones</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Operaciones</h3>
+          <ul>
+            <li>Rutas de recogida</li>
+            <li>Compostaje</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Comercial</h3>
+          <ul>
+            <li>Gestión de clientes</li>
+            <li>Comunicación</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Administración</h3>
+          <ul>
+            <li>Finanzas</li>
+            <li>Trámites</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 EcoBrota · Donde los residuos florecen
+  </footer>
+
+</body>
+</html>
